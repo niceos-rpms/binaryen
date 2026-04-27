@@ -1,0 +1,29 @@
+--- ../test/gtest/CMakeLists.txt.orig	2025-04-09 22:44:59.929649605 +0300
++++ ../test/gtest/CMakeLists.txt	2025-04-09 22:45:58.707890322 +0300
+@@ -1,7 +1,5 @@
+ if(BUILD_FUZZTEST)
+   include_directories(SYSTEM ${PROJECT_SOURCE_DIR}/third_party/fuzztest)
+-else()
+-  include_directories(SYSTEM ${PROJECT_SOURCE_DIR}/third_party/googletest/googletest/include)
+ endif()
+ 
+ set(unittest_SOURCES
+--- ../third_party/CMakeLists.txt.orig	2025-04-09 22:46:07.211712613 +0300
++++ ../third_party/CMakeLists.txt	2025-04-09 22:46:44.380470653 +0300
+@@ -1,15 +1,7 @@
+ if(BUILD_FUZZTEST)
+   add_subdirectory(fuzztest)
+ elseif(BUILD_TESTS)
+-  # fuzztest includes gtest, but if we're not building fuzztest, build gtest ourselves.
+-  add_library(gtest STATIC googletest/googletest/src/gtest-all.cc)
+-  add_library(gtest_main STATIC googletest/googletest/src/gtest_main.cc)
+-  target_compile_options(gtest PRIVATE "-fno-rtti")
+-  target_compile_options(gtest_main PRIVATE "-fno-rtti")
+-  include_directories(
+-    googletest/googletest
+-    googletest/googletest/include
+-  )
++    find_package(GTest)
+ endif()
+ 
+ if(BUILD_LLVM_DWARF)

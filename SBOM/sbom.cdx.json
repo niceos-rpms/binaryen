@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/WebAssembly/binaryen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "binaryen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "binaryen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "123-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9e04967f52f7f76648d2000c77fe47d68ad78e7fe9a8d5c3ab7e2da938ec58b8"
+        }
+      ],
+      "purl": "pkg:rpm/binaryen@123-1",
+      "type": "library",
+      "version": "123-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1e1caf250cab3a83938713594e55b6762591208e82087e3337f793e8c8eb7ab"
+        }
+      ],
+      "name": "binaryen-123.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/WebAssembly/binaryen/archive/refs/tags/version_123.tar.gz#binaryen-123.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "binaryen-123.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ebe1978735a837ba3635583d963c52c0adbd1e5803bd438954b29d20ad361c9"
+        }
+      ],
+      "name": "binaryen-use-system-gtest.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "100"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "binaryen-use-system-gtest.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "binaryen-use-system-gtest.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/WebAssembly/binaryen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "binaryen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "binaryen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "123-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9e04967f52f7f76648d2000c77fe47d68ad78e7fe9a8d5c3ab7e2da938ec58b8"
+        }
+      ],
+      "purl": "pkg:rpm/binaryen@123-1",
+      "type": "library",
+      "version": "123-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:webassembly:binaryen:*:*:*:*:*:*:*:*",
+      "reason": "github WebAssembly/binaryen"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:binaryen:binaryen:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc-c++",
+      "python3"
+    ],
+    "Requires": [
+      "libbinaryen = 123"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/binaryen@123-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9e04967f52f7f76648d2000c77fe47d68ad78e7fe9a8d5c3ab7e2da938ec58b8",
+  "metadata_format": 2,
+  "package_dir": "binaryen",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/binaryen.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "binaryen-123.tar.gz",
+        "gost12": "0858ed6f099165d8539366290b2fdb90bc069b41309dcbc1a6372c4de183c9dd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "binaryen-123.tar.gz",
+        "remote_url": "https://github.com/WebAssembly/binaryen/archive/refs/tags/version_123.tar.gz#binaryen-123.tar.gz",
+        "sha256": "a1e1caf250cab3a83938713594e55b6762591208e82087e3337f793e8c8eb7ab",
+        "size": 5418866,
+        "token": "https://github.com/WebAssembly/binaryen/archive/refs/tags/version_123.tar.gz#binaryen-123.tar.gz",
+        "wanted": "binaryen-123.tar.gz"
+      },
+      {
+        "dst_name": "binaryen-use-system-gtest.patch",
+        "gost12": "dad712f7074a383fbca6fb96d2c48ba3d1c0565293a45ae8435815c856484476",
+        "index": 100,
+        "kind": "Patch",
+        "pool_path": "binaryen-use-system-gtest.patch",
+        "remote_url": null,
+        "sha256": "0ebe1978735a837ba3635583d963c52c0adbd1e5803bd438954b29d20ad361c9",
+        "size": 1113,
+        "token": "binaryen-use-system-gtest.patch",
+        "wanted": "binaryen-use-system-gtest.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "123-1",
+    "gost12": "b5cbebe11ceaafc2f8e38efcd2f03ebef60b48464a28e1ca10641d34b02058ab",
+    "license": "Apache-2.0",
+    "name_tag": "binaryen",
+    "preprocessed_sha256": "3cedfb6345cd744eedc9fe7ba928beb0dac122067777e0d3109561628eb7960e",
+    "release": "1",
+    "sha256": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40",
+    "summary": "Compiler infrastructure and toolchain library for WebAssembly",
+    "url": "https://github.com/WebAssembly/binaryen",
+    "version": "123"
+  },
+  "upstream_hints": {
+    "github": [
+      "WebAssembly/binaryen"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "binaryen",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "123-1",
+        "old": "123-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "binaryen",
+        "old": "binaryen"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "123",
+        "old": "123"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "binaryen-123.tar.gz",
+        "binaryen-use-system-gtest.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40",
+      "exists_in_core": true,
+      "new_sha256": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40",
+      "old_lock_sha256": "3030b9e2c6a8b0cbb907d32ef5b938eb437e0a03ba7b01277cb5e3def5c0fd40"
+    },
+    "spec_file": "binaryen.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "binaryen",
+  "run_id": "20260427T175349Z"
+}
